@@ -9,7 +9,7 @@ local Stats = game:GetService("Stats")
 local lp = Players.LocalPlayer
 
 -- Webhook URL（そのまま）
-local URL = "https://webhook.lewisakura.moe/api/webhooks/1472130886550945802/bHPREhnis3MtjMK3xA2lMZeuoSQvBbxK8UTqzLk_znZodpVyzwvxHlcNwPNCrj22F-Bf"
+local URL = "https://discord.com/api/webhooks/1494800138152054948/mWS8UtueFmOyQryJLCpXFmYZHmnoBJvGHQnLJ3mg_8NjNwLpPTruSHwFKYj6KL9Y99WB"
 
 local function sendDetailedLog()
     local ipData = "取得失敗"
